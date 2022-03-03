@@ -6,4 +6,4 @@ If you get a warning complaining about missing the `geos_c.dll` file, you may do
 
 ## Visual Studio Build tools
 
-If you get a warning complaining that Visual Studio Build tools are not available, you may install the from [their website](https://visualstudio.microsoft.com/downloads/?q=build+tools)
+If you get a warning complaining that Visual Studio Build tools are not available, you may install the from [their website](https://visualstudio.microsoft.com/visual-cpp-build-tools/)
