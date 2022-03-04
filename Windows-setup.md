@@ -1,8 +1,11 @@
 Windows may need additional dependencies to install the default requirements that come with brand new Equipment projects
 
-## geos_c.dll
+## Missing `geos_c.dll`
 
-If you get a warning complaining about missing the `geos_c.dll` file, you may download it from [dll-files.com](https://www.dll-files.com/geos_c.dll.html) and place it to `C:/Windows/System32/geos_c.dll`
+If you get a warning complaining about missing the `geos_c.dll` file, there are 2 options:
+
+- If you do not need Neo4J on your project, you can delete it from your `requirements.txt` file and run `pip install -r requirements.txt`
+- If you need it, you may download the DLL file from [dll-files.com](https://www.dll-files.com/geos_c.dll.html) and place it to `C:/Windows/System32/geos_c.dll`
 
 ## Visual Studio Build tools
 
